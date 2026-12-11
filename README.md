@@ -89,6 +89,7 @@ Port dan konfigurasi aktual mengikuti file Docker Compose yang digunakan pada me
 - `docs/data-model.md` — struktur tabel, relasi, dan model dimensional.
 - `docs/etl-process.md` — proses ekstraksi, transformasi, dan pemuatan data.
 - `docs/superset.md` — konfigurasi koneksi database, dataset, chart, dan dashboard.
+- [`docs/troubleshooting.md`](docs/troubleshooting.md) — panduan pemecahan masalah, termasuk autentikasi PostgreSQL dan koneksi Superset.
 
 ## Catatan Pengembangan
 Project ini masih dalam tahap pengembangan. README ini mencatat kondisi awal yang sudah diverifikasi dan akan diperbarui ketika komponen baru selesai dibangun.
